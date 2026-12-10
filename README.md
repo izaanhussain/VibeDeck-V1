@@ -50,6 +50,6 @@ i used the case from https://github.com/Laval32/Custom-Macropad
 ## Firmware
 VibeDeck uses KMK firmware with CircuitPython, located in the Firmware directory
 ## credits
-i made everything as u can check in the lapse except i tried to make the case which i couldnt so i used the case by https://github.com/Laval32/Custom-Macropad
+i made everything as u can check in the lapse except i tried to make the case which i couldnt so i used the case and firmware written by https://github.com/Laval32/Custom-Macropad
 I do not claim any credit for his works the CAD case credits:- https://github.com/Laval32/
 This project was made and shipped to #embasyy hackclub YSWS
