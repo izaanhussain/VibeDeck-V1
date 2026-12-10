@@ -18,9 +18,11 @@ A custom 3×3 macropad built from scratch with a XIAO RP2040, custom PCB, and 3D
 # PCB 
 The PCB is made in Kicad
 
-<img width="631" height="699" alt="image" src="https://github.com/user-attachments/assets/1b2e9a4e-2680-4fb9-8c8a-fdd011eb03df" />
+<img width="502" height="572" alt="image" src="https://github.com/user-attachments/assets/2a657c04-04e2-4fdb-8c49-ad0e6df2ebd8" />
 
-<img width="802" height="624" alt="image" src="https://github.com/user-attachments/assets/c2662e9d-ed01-4e3d-af60-9538d57e4167" />
+
+<img width="601" height="630" alt="image" src="https://github.com/user-attachments/assets/c419e799-c0d8-4dbe-9e9b-6ec000e8f632" />
+
 
 # Schematic
 
